@@ -25,6 +25,21 @@ body {
 .taskBtn .icon-Plus---16px::before {
     color: #fff !important;
 }
+.btn-icon {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: inherit;
+}
+.btn-icon:focus-visible {
+    outline: 2px solid #0caca7;
+    outline-offset: 2px;
+    border-radius: 2px;
+}
 .modal-dialog {
     position: absolute;
     bottom: 0px;
@@ -48,10 +63,10 @@ body {
     font-weight: 500;
 }
 .everyDetail span::before {
-    color: #b5b7c4;
+    color: #6b6d7c;
 }
 .everyDetail .detail {
-    color: #b5b7c4;
+    color: #6b6d7c;
     font-size: 14px;
     text-transform: capitalize;
     font-weight: 500;
@@ -263,7 +278,7 @@ body {
   }
   .icon-Clear:before {
     content: "\e91d";
-    color: #b5b7c4;
+    color: #6b6d7c;
   }
   .icon-clock-svgrepo-com-1:before {
     content: "\e91e";

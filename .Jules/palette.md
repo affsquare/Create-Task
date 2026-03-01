@@ -1,0 +1,3 @@
+## 2025-05-22 - Improving Modal Accessibility and Contrast
+**Learning:** Interactive icons (like modal close buttons or accordion toggles) must be implemented as `<button type="button">` elements with descriptive `aria-label` attributes instead of generic `<span>` tags to ensure they are keyboard accessible and identifiable by screen readers. Additionally, a secondary text color like `#b5b7c4` often fails WCAG AA contrast standards (ratio 4.5:1+) against white backgrounds, and should be replaced with a darker alternative like `#6b6d7c`.
+**Action:** Use a `.btn-icon` utility class to reset default button styles for icon-only interactive elements and always verify color contrast for secondary UI text.
